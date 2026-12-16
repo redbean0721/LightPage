@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: lightpage-web
-          image: ghcr.io/redbean0721/lightpage:5081589
+          image: ghcr.io/redbean0721/lightpage:817c7ed
           ports:
             - containerPort: 80
           resources:
