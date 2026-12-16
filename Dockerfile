@@ -1,7 +1,8 @@
 FROM node:lts-slim as build-stage
 WORKDIR /app
-COPY package*.json ./
-RUN yarn install
+RUN npm install -g yarn
+COPY package*.json yarn.* ./
+RUN yarn install --frozen-lockfile
 COPY . .
 RUN yarn build
 
